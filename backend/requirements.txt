@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+motor
+python-dotenv
+google-generativeai
+requests
+email-validator
